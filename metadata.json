@@ -1,0 +1,7 @@
+{
+  "name": "CineVoice: Your Cinematic AI Companion",
+  "description": "An intelligent movie recommendation app that you can talk to. CineVoice understands your mood and preferences to suggest the perfect movie, series, or documentary, responding in both text and a choice of cinematic voices.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
